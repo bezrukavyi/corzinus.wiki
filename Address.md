@@ -1,17 +1,5 @@
-# Address
-On :address step you need fill billind and shipping address. Address form comprises of fields:
-- `:first_name`
-- `:last_name`
-- `:name`
-- `:city`
-- `:zip`
-- `:phone`
-- `:country`
-
-IMAGE
-
-Current step based on `Corzinus::Address` model.
-Address model has attributes:
+# How you can use Corinzus::Address?
+Address step based on `Corzinus::Address` model with attributes:
 - `string :first_name`
 - `string :last_name`
 - `string :name`
@@ -19,9 +7,7 @@ Address model has attributes:
 - `string :zip`
 - `string :phone`
 
-##How you can use it?
-
-### Work with relationships
+## Work with relationships
 You can use Corzinus helper `include Corzinus::Relatable::Address` for add relationship to your model
 ```ruby
 ...
@@ -32,7 +18,7 @@ has_addres :billing # or :shipping
 ...
 ```
 
-### Work with address form object
+## Work with address form object
 You can generate instance variable of form object with Corzinus helpers.
 You need include concern `Corzinus::AddressableAttrubutes` in your controller or something else.
 ```ruby
@@ -49,7 +35,7 @@ Then you have:
 | `address_by_params(params)`    | Return form object with name `params[:address_type]` from `params`
 | `set_countries`                | Return all countries with :id, :name, :code in varible `@countries`
 
-### Work with address form object
+## Work with address form object
 Corzinus use [Rectify::Command](https://github.com/andypike/rectify#commands)
 You can update object's address by use command `Corzinus::UpdateAddress`
 ```ruby
