@@ -62,7 +62,7 @@ With corzinus you get opportunity to ordering purchase by checkout. By default c
 `:delivery` depends on the `:address`
 
 ### Order
-`Corzinus::Order` is base model of Corzinus.
+`Corzinus::Order` is base model of Corzinus. It use in `Cart` and `Checkout`.
 
 Order has attributes:
 - `string :state`
