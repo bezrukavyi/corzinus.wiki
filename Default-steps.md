@@ -25,7 +25,7 @@ On this step `person` must choose Delivery service for shipping. Delivery servic
   - `integer :min_days`
   - `integer :max_days`
 
-`Delivery` model has references:
+`Delivery` model has relationships:
   - `has_many :orders`
   - `belongs_to :country`
 
@@ -44,7 +44,7 @@ Current step base by `CreditCard` model.
   - `string :cvv`
   - `string :month_year`
 
-`CreditCard` model has references:
+`CreditCard` model has relationships:
   - `belongs_to :person`
   - `has_many :orders`
 
