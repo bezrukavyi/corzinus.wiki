@@ -86,11 +86,4 @@ Order has 5 states by gem [Aasm](#https://github.com/aasm/aasm)
 | `:delivered`   | Order delivered to the customer (**finish state**)
 | `:canceled`    | Canceled by the manager (**finish state**)
 
-You can change this states by aasm-transactions
-
-| Event          | Changing state                                
-| -------------- | -------------------------------------------
-| `:confirm`     | from: `:in_progress` to: `:processing`
-| `:sent`        | from: `:processing` to: `:in_transit`
-| `:delivered`   | from: `:in_transit` to: `:delivered`
-| `:cancel`      | from: `:processing` to: `:canceled`
+[More info](#https://github.com/bezrukavyi/corzinus/wiki/Order) about `Order`
