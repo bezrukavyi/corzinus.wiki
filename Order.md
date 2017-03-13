@@ -34,13 +34,13 @@ You can change this states by aasm-transactions
 
 Order has useful methods:
 
-| Method                            | Description                     
-| ----------------------------------| -------------------------------------------
-| `add_item(productable, quantity)` | Add to order prodcut `productable` with `quantity` count. If product exist in order this method increment `quantity`
-| `merge_order!(order)`             | Merge order items from `order` to order on which this method was called
-| `items_count`                     | Return summary count of products in order
-| `sub_total`                       | Return sub total cost of products in order
-| `calc_total_cost(additions)`      | Return sub total cost with cost of additions. By default `order` has `delivery_cost` and `coupon_cost`
+| Method                             | Description                     
+| -----------------------------------| -------------------------------------------
+| `add_item!(productable, quantity)` | Add to order prodcut `productable` with `quantity` count and order added item. If product exist in order, this method increment `quantity`
+| `merge_order!(order)`              | Merge order items from `order` to order on which this method was called
+| `items_count`                      | Return summary count of products in order
+| `sub_total`                        | Return sub total cost of products in order
+| `calc_total_cost(additions)`       | Return sub total cost with cost of additions. By default `order` has `delivery_cost` and `coupon_cost`
 
 After run `rails g corzine` to your `person` model([configuration](#https://github.com/bezrukavyi/corzinus/wiki#configuration)) will add necessary relationship
 ```ruby
