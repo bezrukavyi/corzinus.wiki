@@ -57,5 +57,5 @@ By default this page сonsists info about
 - `credit card with secure number`
 - `added to order products`
 
-## Complte
+## Complete
 On this step `person` get message about success complete order and sent [letter](#dsadasd)
