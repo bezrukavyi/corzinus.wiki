@@ -14,7 +14,7 @@ On this step `person` must fill billing and shipping address. Address forms сon
  - `:zip`
  - `:phone`
 
-For more info about [Address](https://github.com/bezrukavyi/corzinus/wiki/Corinzus::Address) model
+For more info about [Address](https://github.com/bezrukavyi/corzinus/wiki/Address) model
 
 ## Delivery
 On this step `person` must choose Delivery service for shipping. Delivery services are displayed depending on the country selected in the shipping address.
