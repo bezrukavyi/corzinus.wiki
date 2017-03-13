@@ -6,7 +6,6 @@ Corzinus is plugin which have logic of cart and checkout. That will be useful fo
 3. [What you get?](#what-you-get?)
   - [Cart](#cart)
   - [Checkout](#checkout)
----
 
 ## Get started
 
