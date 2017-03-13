@@ -7,8 +7,8 @@ For add custom step you need:
 
  | Alias     | Description                                
  | --------- | -------------------------------------------
- | `first`   | Add your STEP_NAME to first position in [checkout_steps](https://github.com/bezrukavyi/corzinus/wiki#configuration)
- | `default` | Add your STEP_NAME before confirm step in [checkout_steps](https://github.com/bezrukavyi/corzinus/wiki#configuration)
+ | `first`   | Add your `STEP_NAME` to first position in [checkout_steps](https://github.com/bezrukavyi/corzinus/wiki#configuration)
+ | `default` | Add your `STEP_NAME` before confirm step in [checkout_steps](https://github.com/bezrukavyi/corzinus/wiki#configuration)
 
 It will add to [checkout_steps](https://github.com/bezrukavyi/corzinus/wiki#configuration) STEP_NAME on STEP_POSITION in your corzinus initializer `config/initializers/corzinus.rb`
 
