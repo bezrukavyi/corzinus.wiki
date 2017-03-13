@@ -87,4 +87,4 @@ Order has 5 states by gem [Aasm](https://github.com/aasm/aasm)
 | `:delivered`   | Order delivered to the customer (**finish state**)
 | `:canceled`    | Canceled by the manager (**finish state**)
 
-[More info](https://github.com/bezrukavyi/corzinus/wiki/Order) about `Order`
+More info in [Order](https://github.com/bezrukavyi/corzinus/wiki/Order)
