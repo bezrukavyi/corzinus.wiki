@@ -1,4 +1,5 @@
 Address step based on `Corzinus::Address` model.
+
 `Corzinus::Address` has attributes:
   - `string :first_name`
   - `string :last_name`
