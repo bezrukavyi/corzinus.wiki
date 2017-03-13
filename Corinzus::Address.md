@@ -1,4 +1,4 @@
-# Corinzus::Address?
+# Corinzus::Address
 Address step based on `Corzinus::Address` model with attributes:
 - `string :first_name`
 - `string :last_name`
