@@ -1,7 +1,10 @@
-For add your custom step you need:
+How i can add custom step?
+
+For add custom step you need:
  1. Run `rails g corzinus:step STEP_NAME STEP_POSITION`
 
- STEP_POSITION can be from 0 to last step index. But we recommend adding it before complete or confirm step. You can do this by STEP_POSITION alias
+ STEP_POSITION can be from 0 to last step index. But we recommend adding it before complete or confirm step. You can do this by STEP_POSITION alias.
+
  | Alias     | Description                                
  | --------- | -------------------------------------------
  | `first`   | Add your STEP_NAME to first position in [checkout_steps](https://github.com/bezrukavyi/corzinus/wiki#configuration)
