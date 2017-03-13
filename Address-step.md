@@ -20,6 +20,7 @@ Address model has attributes:
 - `string :phone`
 
 ##How you can use it?
+
 ### Work with relationships
 You can use Corzinus helper `include Corzinus::Relatable::Address` for add relationship to your model
 ```ruby
@@ -48,14 +49,14 @@ Then you have:
 | `address_by_params(params)`    | Return form object with name `params[:address_type]` from `params`
 | `set_countries`                | Return all countries with :id, :name, :code in varible `@countries`
 
-#### Work with address form object
+### Work with address form object
 Corzinus use [Rectify::Command](https://github.com/andypike/rectify#commands)
 You can update object's address by use command `Corzinus::UpdateAddress`
 ```ruby
 Corzinus::UpdateAddress.call(addressable: user, params: params)
 ```
 
-### Full example
+## Full example
 You can use corzinus address for your model
 Full example for `User`:
 
