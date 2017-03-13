@@ -41,3 +41,20 @@ Order has useful methods:
 | `items_count`                     | Return summary count of products in order
 | `sub_total`                       | Return sub total cost of products in order
 | `calc_total_cost(additions)`      | Return sub total cost with cost of additions. By default `order` has `delivery_cost` and `coupon_cost`
+
+After run `rails g corzine` to your `person` model([configuration](#https://github.com/bezrukavyi/corzinus/wiki#configuration)) will add necessary relationship
+```ruby
+...
+include Corzinus::Relatable::Order
+
+has_orders
+...
+```
+`person` also will get few useful method for work with `order`
+
+| Method                         | Description                     
+| -------------------------------| -------------------------------------------
+| `order_in_progress`            | Return last order `in_progress` state if absent create new order
+| `complete_order`               | Return last order in `processing` state
+| `purchase(productable)`        | Return delivered orders in which `person` manage purchase of `productable`
+| `bought_product?(productable)` | Return true if `person` bought `productable`
