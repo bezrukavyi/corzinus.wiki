@@ -1,4 +1,4 @@
-# Default steps
+# Default steps:
 
 By default `Checkout` сonsists of next steps
    - [Address](#address)
@@ -6,3 +6,6 @@ By default `Checkout` сonsists of next steps
    - [Payment](#order)
    - [Confirm](#confirm)
    - [Complete](#complete)
+
+## Address
+On this step `person` (configuration(https://github.com/bezrukavyi/corzinus/wiki#configuration))
