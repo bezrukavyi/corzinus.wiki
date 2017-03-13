@@ -1,5 +1,5 @@
-# Address step
-On this step you need fill billind and shipping address. Address form comprises of fields:
+# Address
+On :address step you need fill billind and shipping address. Address form comprises of fields:
 - `:first_name`
 - `:last_name`
 - `:name`
