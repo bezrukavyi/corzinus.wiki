@@ -1,10 +1,15 @@
-Address step based on `Corzinus::Address` model with attributes:
-- `string :first_name`
-- `string :last_name`
-- `string :name`
-- `string :city`
-- `string :zip`
-- `string :phone`
+Address step based on `Corzinus::Address` model.
+`Corzinus::Address` has attributes:
+  - `string :first_name`
+  - `string :last_name`
+  - `string :name`
+  - `string :city`
+  - `string :zip`
+  - `string :phone`
+
+`Corzinus::Address` has relationships:
+  - `belongs_to :addressable, polymorphic: true`
+  - `belongs_to :country`
 
 ## How you can use Corzinus::Address?
 
