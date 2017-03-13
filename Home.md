@@ -62,7 +62,8 @@ With corzinus you get opportunity to ordering purchase by checkout. By default c
 
 `:delivery` depends on the `:address`
 
-You also can add [custom step](https://github.com/bezrukavyi/corzinus/wiki/How-i-can-add-custom-step%3F)
+
+#### You also can add [custom step](https://github.com/bezrukavyi/corzinus/wiki/How-i-can-add-custom-step%3F)
 
 ### Order
 `Corzinus::Order` is base model of Corzinus. It use in `Cart` and `Checkout`.
