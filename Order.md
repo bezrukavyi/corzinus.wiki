@@ -1,4 +1,3 @@
-# Order
 `Corzinus::Order` is base model of Corzinus. It use in `Cart` and `Checkout`.
 
 Order has attributes:
