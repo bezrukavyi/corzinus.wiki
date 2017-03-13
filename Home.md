@@ -55,12 +55,14 @@ With corzinus you get opportunity to ordering purchase by checkout. By default c
  2. `:delivery` – choose delivery method by selected shipping address in the previous step
  3. `:payment` – fill credit card requisites
  4. `:confirm` – show info about `:address` `:delivery` `:payment` steps
- 5. `:complete` – show success message about finished order and sent a [letter](#order-letter) to the user's mail
+ 5. `:complete` – show success message about finished order and sent a [letter](https://github.com/bezrukavyi/corzinus/blob/Dev/app/views/corzinus/checkout_mailer/complete.html.haml) to the user's mail
 
-`[:address, :delivery, :payment]` – are not required, so you can [disable](#disable-step) one/all of them
+`[:address, :delivery, :payment]` – are not required, so you can remove one/all of them
 `[:confirm, :complete]` – are required and can not be removed.
 
 `:delivery` depends on the `:address`
+
+You also can add [custom step](https://github.com/bezrukavyi/corzinus/wiki/How-i-can-add-custom-step%3F)
 
 ### Order
 `Corzinus::Order` is base model of Corzinus. It use in `Cart` and `Checkout`.
