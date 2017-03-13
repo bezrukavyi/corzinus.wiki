@@ -24,7 +24,7 @@ In `config/initializers/corzinus.rb`
 config.person_class = 'MyUserClass'
 
 # Define checkout steps
-config.checkout_steps = [:step_1, :step_2, ... :confirm, :complete]
+config.checkout_steps = [:address, :delivery, :payment, :confirm, :complete]
 ...
 ```
 ### Integration into the templates
