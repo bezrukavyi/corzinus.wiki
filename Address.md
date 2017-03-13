@@ -1,5 +1,5 @@
-# Address
-On this step you need fill billind and shipping address. Address form has fields:
+# Address step
+On this step you need fill billind and shipping address. Address form comprises of fields:
 - `:first_name`
 - `:last_name`
 - `:name`
@@ -8,6 +8,9 @@ On this step you need fill billind and shipping address. Address form has fields
 - `:phone`
 - `:country`
 
+IMAGE
+
+Current step based on `Corzinus::Address` model.
 Address model has attributes:
 - `string :first_name`
 - `string :last_name`
@@ -16,8 +19,8 @@ Address model has attributes:
 - `string :zip`
 - `string :phone`
 
-
-#### Work with relationships
+##How you can use it?
+### Work with relationships
 You can use Corzinus helper `include Corzinus::Relatable::Address` for add relationship to your model
 ```ruby
 ...
@@ -28,7 +31,7 @@ has_addres :billing # or :shipping
 ...
 ```
 
-#### Work with address form object
+### Work with address form object
 You can generate instance variable of form object with Corzinus helpers.
 You need include concern `Corzinus::AddressableAttrubutes` in your controller or something else.
 ```ruby
@@ -52,7 +55,7 @@ You can update object's address by use command `Corzinus::UpdateAddress`
 Corzinus::UpdateAddress.call(addressable: user, params: params)
 ```
 
-#### Full example
+### Full example
 You can use corzinus address for your model
 Full example for `User`:
 
