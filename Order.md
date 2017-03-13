@@ -34,8 +34,6 @@ You can change this states by aasm-transactions
 
 Order has useful methods:
 
-Order has useful methods:
-
 | Method                            | Description                     
 | ----------------------------------| -------------------------------------------
 | `add_item(productable, quantity)` | Add to order prodcut `productable` with `quantity` count. If product exist in order this method increment `quantity`
