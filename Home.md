@@ -1,7 +1,7 @@
 # Corzinus
 Corzinus is plugin which have logic of cart and checkout. That will be useful for your online-store
 
-# How resolve conflict with `develop` branch
+### How resolve conflict with `develop` branch
 ```bash
 # Go to develop branch
 git checkout develop
@@ -14,7 +14,9 @@ git merge develop
 # Create empty commit
 git commit
 # Push merged changes
-git pu
+git push origin branch-name
+```
+
 
 1. [Get started](#get-started)
 2. [Configuration](#configuration)
